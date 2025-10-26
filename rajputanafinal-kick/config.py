@@ -5,7 +5,7 @@ load_dotenv()
 
 class Config:
     # Bot Configuration
-    BOT_TOKEN = os.getenv("BOT_TOKEN", "8049587538:AAGu-BP1Y0wmwA_uElx3iGV0mtTXKjRhFWQ")
+    BOT_TOKEN = os.getenv("BOT_TOKEN", "8049587538:AAG-o4ywI9_e0tK-qSlBEatSmY16MiiazGY")
     API_ID = int(os.getenv("API_ID", "23357672"))
     API_HASH = os.getenv("API_HASH", "4cc7c7b793426e5ffdc3a75dadfd6223")
     
