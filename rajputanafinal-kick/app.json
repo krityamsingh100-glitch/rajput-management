@@ -1,0 +1,44 @@
+{
+  "name": "Algora - Advanced Telegram Bot",
+  "description": "Powerful all-in-one Telegram bot with moderation, music, and automation features",
+  "repository": "https://github.com/yourusername/algora-bot",
+  "keywords": ["telegram", "bot", "moderation", "music", "automation"],
+  "stack": "heroku-20",
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Your Telegram bot token from @BotFather",
+      "required": true
+    },
+    "API_ID": {
+      "description": "Your Telegram API ID",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Your Telegram API Hash",
+      "required": true
+    },
+    "DATABASE_URL": {
+      "description": "MongoDB connection string (optional)",
+      "required": false
+    },
+    "REDIS_URL": {
+      "description": "Redis connection string (optional)",
+      "required": false
+    },
+    "MUSIC_SESSION": {
+      "description": "Music session string (optional)",
+      "required": false
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
